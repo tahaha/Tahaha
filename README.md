@@ -2,11 +2,11 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./dark.svg" alt="tahaha — Software Engineer. Web geliştirme; JavaScript, React, Vite, Tailwind CSS, GitHub Actions." width="100%">
+    <img src="./dark.svg" alt="Taha Barut (tahaha) — Software Engineer. Web geliştirme; JavaScript, React, Vite, Tailwind CSS, GitHub Actions." width="100%">
   </picture>
 </p>
 
-## 👋 Merhaba, ben tahaha
+## 👋 Merhaba, ben Taha Barut
 
 Yazılım mühendisiyim. Web için ürünler geliştiriyorum.
 
