@@ -12,29 +12,20 @@ Yazılım mühendisiyim. Full-stack web uygulamaları geliştiriyor, CI/CD ve De
 
 ## 🔄 Şu an: 360° Değerlendirme — Divizyon
 
-[**Divizyon/360-degerlendirme-sistemi**](https://github.com/Divizyon/360-degerlendirme-sistemi) · *Divizyon x Zerotoone Yazılım Geliştirme Programı*
+[**Divizyon/360-degerlendirme-sistemi**](https://github.com/Divizyon/360-degerlendirme-sistemi) · Gelişim programı için rol bazlı 360° değerlendirme sistemi (ekip projesi). Ekipte DevOps'tan sorumluyum, bir yandan da özellik geliştiriyorum.
 
-Programdaki katılımcıların gelişimini ortak kriterlerle ölçen, rol bazlı bir web uygulaması. Her sprint sonunda değerlendirme altı ilişkiden gelir: öz, akran, mentor, program ekibi ve bunların karşılıkları. Akran değerlendirmeleri anonimdir. Ekipte hem DevOps sorumluluğunu üstleniyorum hem de özellik geliştiriyorum.
-
-**⚙️ DevOps ve altyapı**
-- Her PR'da lint, tip kontrolü, build ve testi çalıştıran CI pipeline'ını kurdum.
-- Kod güvenliği için CodeQL analizi, bağımlılık incelemesi ve istemci tarafına sızan gizli anahtar kontrolü ekledim.
-- `dev` → `main` dal akışını, `main` korumasını ve PR şablonunu kurdum. PR dal adı ile başlığını denetleyen ve eski dalları temizleyen workflow'ları yazdım.
-- Vercel dağıtımını yalnızca `dev` ve `main` dallarına sınırladım. Ekibin DevOps dokümanını, katkı rehberini ve güvenlik politikasını yazdım.
-
-**🧮 Puanlama ve sonuçlar**
-- Bireysel ve toplam sprint puanlarını hesaplayan motoru ve program ekibinin sonuç ekranını geliştirdim.
-- Değerlendirme türlerini ve ağırlıklı genel puanı tanımlamayı sağladım.
-
-**📥 Veri aktarımı**
-- Storage, `imports` ve `import_rows` üzerinden çalışan ortak aktarım akışını kurdum.
-- Geçmiş akran değerlendirmelerini değerlendirici gizliliğini koruyarak sisteme aktardım.
-- Hatalı kayıtları tespit edip puanlamadan çıkaran, listeleyip CSV olarak dışa aktaran ve ekrandan düzeltilmelerini sağlayan araçları geliştirdim.
-
-**🔗 Program İzleme entegrasyonu**
-- Dönem sonuçlarını katılımcının ekibiyle ilişkilendirdim.
-- Boş puanların sıfır yerine boş gitmesini ve son güncellenme zamanının aktarılmasını sağladım.
-- "Kim kimi değerlendirdi" bilgisini yalnızca yetkili program ekibine açtım.
+| Ne yaptım | Neyle |
+| --- | --- |
+| Her PR'da lint, tip kontrolü, build ve test çalıştıran CI | GitHub Actions |
+| Kod güvenliği: CodeQL, bağımlılık incelemesi, gizli anahtar kontrolü | CodeQL · Dependency Review |
+| `dev` → `main` dal akışı, PR adı kontrolü, eski dal temizliği | GitHub Actions · Bash |
+| Yalnızca `dev` ve `main` dallarına dağıtım | Vercel |
+| Sprint puanı hesaplama, ağırlıklı genel puan, sonuç ekranı | Next.js · TypeScript · Supabase |
+| CSV/Excel veri aktarımı, hatalı kayıt tespiti ve düzeltme | Supabase Storage · PapaParse · read-excel-file |
+| Geçmiş akran verilerini anonimliği koruyarak aktarma | Supabase · Zod |
+| Program İzleme entegrasyonu ve erişim yetkileri | Supabase (Postgres) |
+| Birim testleri | Vitest |
+| 🔧 Devam ediyor: repo ve CI güçlendirme, PR adlandırma kontrolü, ajan kuralları | GitHub Actions |
 
 ## 🚀 Projeler
 
